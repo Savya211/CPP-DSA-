@@ -1,0 +1,13 @@
+# Visual Studio Code configuration
+.vscode/
+
+# Compiled binaries and build output
+*.exe
+*.out
+*.o
+*.obj
+*.class
+output/
+
+# Temporary runner files
+**/tempCodeRunnerFile.cpp

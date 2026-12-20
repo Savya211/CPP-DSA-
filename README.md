@@ -4,23 +4,23 @@ A collection of C++ practice programs covering basic programming concepts, patte
 
 ## Repository Structure
 
-| Folder               | Topics                                                                      |
-| -------------------- | --------------------------------------------------------------------------- |
-| `advance pattern/`   | Advanced number, star, and rhombus patterns                                 |
-| `array/`             | Array operations and practice problems                                      |
-| `binary/`            | Binary-related exercises, prime, factorial, Armstrong, and reverse programs |
-| `class/`             | C++ classes, constructors, inheritance, operators, and OOP concepts         |
-| `DSA/`               | Trees, binary search trees, heaps, stacks, linked lists, and more           |
-| `exam/`              | Examination and practice programs                                           |
-| `functions/`         | Functions, recursion, Pascal's triangle, and searching exercises            |
-| `memory allocation/` | Dynamic memory allocation examples                                          |
-| `new things/`        | Additional C++ concepts and exercises                                       |
-| `pattern/`           | Star, alphabet, number, hollow, and butterfly patterns                      |
-| `practical/`         | Laboratory and practical exercise programs                                  |
-| `Project/`           | Small C++ projects                                                          |
-| `String/`            | String and character exercises                                              |
-| `switch/`            | `switch-case` and calculator examples                                       |
-| `vector/`            | Standard Library `vector` examples                                          |
+| Folder | Topics |
+|---|---|
+| `advance pattern/` | Advanced number, star, and rhombus patterns |
+| `array/` | Array operations and practice problems |
+| `binary/` | Binary-related exercises, prime, factorial, Armstrong, and reverse programs |
+| `class/` | C++ classes, constructors, inheritance, operators, and OOP concepts |
+| `DSA/` | Trees, binary search trees, heaps, stacks, linked lists, and more |
+| `exam/` | Examination and practice programs |
+| `functions/` | Functions, recursion, Pascal's triangle, and searching exercises |
+| `memory allocation/` | Dynamic memory allocation examples |
+| `new things/` | Additional C++ concepts and exercises |
+| `pattern/` | Star, alphabet, number, hollow, and butterfly patterns |
+| `practical/` | Laboratory and practical exercise programs |
+| `Project/` | Small C++ projects |
+| `String/` | String and character exercises |
+| `switch/` | `switch-case` and calculator examples |
+| `vector/` | Standard Library `vector` examples |
 
 ## Requirements
 
